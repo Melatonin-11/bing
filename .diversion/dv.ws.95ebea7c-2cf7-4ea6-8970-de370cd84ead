@@ -1,0 +1,14 @@
+{
+  "WorkspaceID": "dv.ws.95ebea7c-2cf7-4ea6-8970-de370cd84ead",
+  "RepoID": "dv.repo.3a4a77c0-71f6-4940-ae14-70ccf9b243c4",
+  "Path": "D:\\UnityProject\\bingqiu",
+  "AccountID": "1565593204_at_qq.com",
+  "BranchID": "dv.branch.1",
+  "BranchName": "main",
+  "CommitID": "dv.commit.1",
+  "Paused": false,
+  "ShouldDownload": true,
+  "RepoName": "bingqiu",
+  "ReadOnly": false,
+  "DigestMethod": "sha1"
+}
